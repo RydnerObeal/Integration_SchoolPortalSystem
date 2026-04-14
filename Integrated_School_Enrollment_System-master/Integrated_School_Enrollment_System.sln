@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Integrated_School_Enrollment_System", "Integrated_School_Enrollment_System\Integrated_School_Enrollment_System.vbproj", "{7BF2A245-BE34-4B4C-B982-62C84D4DBFE4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BF2A245-BE34-4B4C-B982-62C84D4DBFE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BF2A245-BE34-4B4C-B982-62C84D4DBFE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BF2A245-BE34-4B4C-B982-62C84D4DBFE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BF2A245-BE34-4B4C-B982-62C84D4DBFE4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {198D9564-5BAA-45C3-9C90-8F676AB19892}
+	EndGlobalSection
+EndGlobal
